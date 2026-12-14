@@ -1,0 +1,2 @@
+Retrieval-Augmented Generation combines a vector retriever with a Large Language Model.
+Instead of retraining the model on private company data, RAG fetches relevant document chunks at query time and injects them into the prompt.

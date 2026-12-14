@@ -1,0 +1,2 @@
+Python is a high-level, interpreted programming language widely used for AI, Machine Learning, and backend engineering.
+Frameworks like FastAPI and LangChain make it the default choice for building production RAG pipelines.

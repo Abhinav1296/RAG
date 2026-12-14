@@ -1,0 +1,14 @@
+# Secrets & environments
+.env
+.venv/
+
+# Generated artifacts
+vector_store/
+__pycache__/
+*.pyc
+
+# Editor settings (untracked)
+.vscode/
+
+# Personal documents (repo is public)
+data/*.pdf
