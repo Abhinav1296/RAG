@@ -1,4 +1,4 @@
-//foundation dependencies//
+# foundation dependencies
 langchain-core
 langchain-community
 langchain-text-splitters
@@ -10,7 +10,11 @@ python-dotenv
 langchain-groq
 langchain-huggingface
 
-//production dependencies//
+# production dependencies
 rank-bm25
 tiktoken
 langsmith
+psycopg[binary]
+pgvector
+fastapi
+uvicorn[standard]
