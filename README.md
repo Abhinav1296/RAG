@@ -31,6 +31,7 @@ Scripts in `part2_production/scripts/`, walkthroughs in `part2_production/explai
 | 3 | Observability (LangSmith) | `03_observability_langsmith.py` | [explain](part2_production/explain/03_observability_langsmith.md) |
 | 4 | Supabase / pgvector | `04_pgvector_supabase.py` | [explain](part2_production/explain/04_pgvector_supabase.md) |
 | 5 | Security & FastAPI | `05_security_and_fastapi.py` | [explain](part2_production/explain/05_security_and_fastapi.md) |
+| 6 | Advanced agentic RAG (LangGraph) | `06_advanced_agentic_rag.py` | [explain](part2_production/explain/06_advanced_agentic_rag.md) |
 
 ## Run commands
 
@@ -48,6 +49,7 @@ python part2_production/scripts/02_reranking_and_token_budgeting.py
 python part2_production/scripts/03_observability_langsmith.py
 python part2_production/scripts/04_pgvector_supabase.py
 python part2_production/scripts/05_security_and_fastapi.py
+python part2_production/scripts/06_advanced_agentic_rag.py
 ```
 
 Paths resolve from each file's own location, so these also work from any other directory.
