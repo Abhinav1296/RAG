@@ -22,7 +22,7 @@ Scripts in `part1_foundations/scripts/`, walkthroughs in `part1_foundations/expl
 
 ## Part 2 — Production RAG
 
-Scripts in `part2_production/scripts/`, walkthroughs in `part2_production/explain/`. Full table (with required `.env` keys): [part2_production/README.md](part2_production/README.md).
+Concept guide: [notes/05_part2_production_rag_guide.md](notes/05_part2_production_rag_guide.md). Scripts in `part2_production/scripts/`, walkthroughs in `part2_production/explain/`. Full table (with required `.env` keys): [part2_production/README.md](part2_production/README.md).
 
 | # | Module | Script | Walkthrough |
 |---|--------|--------|-------------|

@@ -1,6 +1,6 @@
 # Part 2 — Production RAG
 
-Roadmap: [notes/production_roadmap.md](../notes/production_roadmap.md). Shared at the repo root: `.venv/`, `.env`, `data/`, `vector_store/`, `requirements.txt`.
+Roadmap: [notes/production_roadmap.md](../notes/production_roadmap.md). Concept guide: [notes/05_part2_production_rag_guide.md](../notes/05_part2_production_rag_guide.md). Shared at the repo root: `.venv/`, `.env`, `data/`, `vector_store/`, `requirements.txt`.
 
 | # | Module | Script (`scripts/`) | Walkthrough (`explain/`) | Needs in `.env` |
 |---|--------|---------------------|--------------------------|-----------------|
