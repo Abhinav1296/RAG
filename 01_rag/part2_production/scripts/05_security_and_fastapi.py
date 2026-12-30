@@ -6,8 +6,8 @@ from contextlib import asynccontextmanager
 from dotenv import load_dotenv
 
 # 1. Load .env FIRST (Groq + LangSmith keys)
-BASE_DIR = Path(__file__).resolve().parents[2]
-load_dotenv(BASE_DIR / ".env")
+REPO_ROOT = Path(__file__).resolve().parents[3]  # monorepo root (holds .env)
+load_dotenv(REPO_ROOT / ".env")
 
 import uvicorn
 from fastapi import FastAPI, Depends, Header, HTTPException, status

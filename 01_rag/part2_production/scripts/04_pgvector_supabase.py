@@ -7,8 +7,8 @@ from pgvector.psycopg import register_vector
 from langchain_huggingface import HuggingFaceEmbeddings
 
 # 1. Load DATABASE_URL from RAG/.env
-BASE_DIR = Path(__file__).resolve().parents[2]
-load_dotenv(BASE_DIR / ".env")
+REPO_ROOT = Path(__file__).resolve().parents[3]  # monorepo root (holds .env)
+load_dotenv(REPO_ROOT / ".env")
 
 DATABASE_URL = os.getenv("DATABASE_URL")
 if not DATABASE_URL:

@@ -5,9 +5,9 @@ from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_community.vectorstores import FAISS
 
 # 1. Define clean paths inside RAG/
-BASE_DIR = Path(__file__).resolve().parents[2]
-TEXT_DIR = BASE_DIR / "data" / "text_files"
-INDEX_DIR = BASE_DIR / "vector_store" / "faiss_index"
+RAG_DIR = Path(__file__).resolve().parents[2]  # 01_rag/ (holds data/ and vector_store/)
+TEXT_DIR = RAG_DIR / "data" / "text_files"
+INDEX_DIR = RAG_DIR / "vector_store" / "faiss_index"
 
 # 2. Load and chunk documents (Modules 2 & 3)
 loader = DirectoryLoader(

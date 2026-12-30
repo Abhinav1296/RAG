@@ -4,8 +4,8 @@ from pathlib import Path
 from dotenv import load_dotenv
 
 # 1. CRITICAL: Load .env FIRST before importing LangSmith/LangChain tracing hooks!
-BASE_DIR = Path(__file__).resolve().parents[2]
-load_dotenv(BASE_DIR / ".env")
+REPO_ROOT = Path(__file__).resolve().parents[3]  # monorepo root (holds .env)
+load_dotenv(REPO_ROOT / ".env")
 
 import tiktoken
 from langsmith import traceable

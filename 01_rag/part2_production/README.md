@@ -1,6 +1,6 @@
 # Part 2 — Production RAG
 
-Roadmap: [notes/production_roadmap.md](../notes/production_roadmap.md). Concept guide: [notes/05_part2_production_rag_guide.md](../notes/05_part2_production_rag_guide.md). Shared at the repo root: `.venv/`, `.env`, `data/`, `vector_store/`, `requirements.txt`.
+Roadmap: [notes/production_roadmap.md](../notes/production_roadmap.md). Concept guide: [notes/05_part2_production_rag_guide.md](../notes/05_part2_production_rag_guide.md). Shared at the repo root: `.venv/`, `.env`, `requirements.txt`. Local data lives in `01_rag/data/` and `01_rag/vector_store/`.
 
 | # | Module | Script (`scripts/`) | Walkthrough (`explain/`) | Needs in `.env` |
 |---|--------|---------------------|--------------------------|-----------------|
@@ -11,10 +11,10 @@ Roadmap: [notes/production_roadmap.md](../notes/production_roadmap.md). Concept 
 | 5 | Security guardrails & FastAPI | `05_security_and_fastapi.py` | [05](explain/05_security_and_fastapi.md) | `GROQ_API_KEY` |
 | 6 | Modern advanced RAG (contextual retrieval, agentic RAG with LangGraph) | `06_advanced_agentic_rag.py` | [06](explain/06_advanced_agentic_rag.md) | `GROQ_API_KEY` |
 
-Run from the `RAG/` root with `.venv` active (paths resolve from each file's location, so any directory works):
+Run from the repo root with `.venv` active (paths resolve from each file's location, so any directory works):
 
 ```powershell
-python part2_production/scripts/01_debugging_and_hybrid_search.py
+python 01_rag/part2_production/scripts/01_debugging_and_hybrid_search.py
 ```
 
 Module 5 starts a local API server on `http://127.0.0.1:8000`; stop it with Ctrl+C.
