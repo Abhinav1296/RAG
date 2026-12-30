@@ -12,3 +12,11 @@ __pycache__/
 
 # Personal documents (repo is public)
 data/*.pdf
+
+# Secrets & credentials notes
+prod-supabase-password.txt
+*password*.txt
+*.secret
+
+# Tool caches
+.ruff_cache/

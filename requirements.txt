@@ -1,3 +1,4 @@
+# foundation dependencies
 langchain-core
 langchain-community
 langchain-text-splitters
@@ -8,3 +9,12 @@ pypdf
 python-dotenv
 langchain-groq
 langchain-huggingface
+
+# production dependencies
+rank-bm25
+tiktoken
+langsmith
+psycopg[binary]
+pgvector
+fastapi
+uvicorn[standard]
