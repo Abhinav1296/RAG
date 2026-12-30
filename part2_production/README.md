@@ -1,6 +1,6 @@
 # Part 2 — Production RAG
 
-Roadmap: [notes/production_roadmap.md](../notes/production_roadmap.md). Shared at the repo root: `.venv/`, `.env`, `data/`, `vector_store/`, `requirements.txt`.
+Roadmap: [notes/production_roadmap.md](../notes/production_roadmap.md). Concept guide: [notes/05_part2_production_rag_guide.md](../notes/05_part2_production_rag_guide.md). Shared at the repo root: `.venv/`, `.env`, `data/`, `vector_store/`, `requirements.txt`.
 
 | # | Module | Script (`scripts/`) | Walkthrough (`explain/`) | Needs in `.env` |
 |---|--------|---------------------|--------------------------|-----------------|
@@ -9,7 +9,7 @@ Roadmap: [notes/production_roadmap.md](../notes/production_roadmap.md). Shared a
 | 3 | Observability & tracing (LangSmith) | `03_observability_langsmith.py` | [03](explain/03_observability_langsmith.md) | `GROQ_API_KEY`, `LANGSMITH_TRACING`, `LANGSMITH_API_KEY`, `LANGSMITH_PROJECT` |
 | 4 | Production vector DB (Supabase / pgvector) | `04_pgvector_supabase.py` | [04](explain/04_pgvector_supabase.md) | `DATABASE_URL` |
 | 5 | Security guardrails & FastAPI | `05_security_and_fastapi.py` | [05](explain/05_security_and_fastapi.md) | `GROQ_API_KEY` |
-| 6 | Modern advanced RAG | _not built yet_ | — | — |
+| 6 | Modern advanced RAG (contextual retrieval, agentic RAG with LangGraph) | `06_advanced_agentic_rag.py` | [06](explain/06_advanced_agentic_rag.md) | `GROQ_API_KEY` |
 
 Run from the `RAG/` root with `.venv` active (paths resolve from each file's location, so any directory works):
 
