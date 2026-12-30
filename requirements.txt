@@ -19,3 +19,6 @@ pgvector
 fastapi
 uvicorn[standard]
 langgraph
+
+# langchain
+langchain
