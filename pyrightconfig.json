@@ -2,6 +2,6 @@
   "pythonVersion": "3.13",
   "venvPath": ".",
   "venv": ".venv",
-  "extraPaths": ["part1_foundations/modular_app"],
+  "extraPaths": ["01_rag/part1_foundations/modular_app"],
   "exclude": [".venv", "**/__pycache__"]
 }

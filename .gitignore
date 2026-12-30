@@ -3,7 +3,7 @@
 .venv/
 
 # Generated artifacts
-vector_store/
+**/vector_store/
 __pycache__/
 *.pyc
 
@@ -11,7 +11,7 @@ __pycache__/
 .vscode/
 
 # Personal documents (repo is public)
-data/*.pdf
+**/data/*.pdf
 
 # Secrets & credentials notes
 prod-supabase-password.txt

@@ -9,14 +9,15 @@ from langchain_core.output_parsers import StrOutputParser
 from langchain_core.runnables import RunnablePassthrough
 
 # 1. Load secret keys from RAG/.env into environment variables
-BASE_DIR = Path(__file__).resolve().parents[2]
-load_dotenv(BASE_DIR / ".env")
+RAG_DIR = Path(__file__).resolve().parents[2]    # 01_rag/ (holds data/ and vector_store/)
+REPO_ROOT = Path(__file__).resolve().parents[3]  # monorepo root (holds .env)
+load_dotenv(REPO_ROOT / ".env")
 
 if not os.getenv("GROQ_API_KEY"):
     raise ValueError("GROQ_API_KEY not found! Check your RAG/.env file.")
 
 # 2. Load the SAME embedding model and persisted FAISS index from Module 4
-INDEX_DIR = BASE_DIR / "vector_store" / "faiss_index"
+INDEX_DIR = RAG_DIR / "vector_store" / "faiss_index"
 embeddings = HuggingFaceEmbeddings(
     model_name="sentence-transformers/all-MiniLM-L6-v2"
 )

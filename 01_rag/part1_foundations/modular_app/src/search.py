@@ -8,8 +8,9 @@ from src.data_loader import load_all_documents
 from src.embedding import EmbeddingPipeline
 from src.vectorstore import FaissVectorStore
 
-# search.py -> src -> modular_app -> part1_foundations -> RAG (project root)
-PROJECT_ROOT = Path(__file__).resolve().parents[3]
+# search.py -> src -> modular_app -> part1_foundations -> 01_rag -> repo root
+RAG_DIR = Path(__file__).resolve().parents[3]    # 01_rag/ (holds data/ and vector_store/)
+REPO_ROOT = Path(__file__).resolve().parents[4]  # monorepo root (holds .env)
 
 
 class RAGSearch:
@@ -17,14 +18,14 @@ class RAGSearch:
 
     def __init__(
         self,
-        data_dir: str | Path = PROJECT_ROOT / "data",
-        persist_dir: str | Path = PROJECT_ROOT / "vector_store" / "faiss_index",
+        data_dir: str | Path = RAG_DIR / "data",
+        persist_dir: str | Path = RAG_DIR / "vector_store" / "faiss_index",
         embedding_model: str = "sentence-transformers/all-MiniLM-L6-v2",
         llm_model: str = "llama-3.3-70b-versatile",
         rebuild_index: bool = False,
     ):
         # 1. Load environment variables (.env)
-        load_dotenv(PROJECT_ROOT / ".env")
+        load_dotenv(REPO_ROOT / ".env")
         if not os.getenv("GROQ_API_KEY"):
             raise ValueError("GROQ_API_KEY missing. Check your RAG/.env file.")
 

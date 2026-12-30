@@ -3,9 +3,9 @@
 - `TextLoader`, `PyPDFLoader`, and `DirectoryLoader` are wrappers (helper classes that hide messy file-reading logic behind one simple `.load()` method).
 
 ### `DATA_DIR = Path(__file__).resolve().parents[2] / "data"`
-- `__file__` is the path to the current script (`.../RAG/part1_foundations/scripts/02_data_loaders.py`).
+- `__file__` is the path to the current script (`.../RAG/01_rag/part1_foundations/scripts/02_data_loaders.py`).
 - `.resolve()` converts it to a full absolute path (the complete path starting from `C:\...`).
-- `.parents[2]` walks up the folder tree from the script: `parents[0]` is `scripts/`, `parents[1]` is `part1_foundations/`, and `parents[2]` is the `RAG/` root. Then `/ "data"` joins `data` onto it. That guarantees the script finds `RAG/data/` no matter which folder your terminal is currently inside.
+- `.parents[2]` walks up the folder tree from the script: `parents[0]` is `scripts/`, `parents[1]` is `part1_foundations/`, and `parents[2]` is the `01_rag/` folder. Then `/ "data"` joins `data` onto it. That guarantees the script finds `01_rag/data/` no matter which folder your terminal is currently inside.
 
 ### Block 1 (`TextLoader`)
 - `TextLoader(str(...), encoding="utf-8")` prepares the loader. `encoding="utf-8"` (the standard text character map covering English, symbols, and international characters) prevents Windows from crashing on special characters.

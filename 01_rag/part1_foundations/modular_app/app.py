@@ -4,7 +4,7 @@ from src.search import RAGSearch
 
 
 def main():
-    # app.py -> modular_app -> part1_foundations -> RAG (project root)
+    # app.py -> modular_app -> part1_foundations -> 01_rag (holds data/ and vector_store/)
     base_dir = Path(__file__).resolve().parents[2]
 
     # Set rebuild_index=True whenever you add/edit files inside RAG/data/

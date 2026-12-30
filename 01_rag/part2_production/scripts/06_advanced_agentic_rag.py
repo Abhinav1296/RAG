@@ -4,8 +4,8 @@ from typing import TypedDict, Literal
 from dotenv import load_dotenv
 
 # 1. Load .env FIRST so LangSmith auto-traces our entire LangGraph loop!
-BASE_DIR = Path(__file__).resolve().parents[2]
-load_dotenv(BASE_DIR / ".env")
+REPO_ROOT = Path(__file__).resolve().parents[3]  # monorepo root (holds .env)
+load_dotenv(REPO_ROOT / ".env")
 
 if not os.getenv("GROQ_API_KEY"):
     raise ValueError("GROQ_API_KEY missing in RAG/.env")
