@@ -5,8 +5,8 @@ One repo, one shared environment. `.venv/`, `.env` and `requirements.txt` live a
 | # | Folder | Topic | Status |
 |---|--------|-------|--------|
 | 1 | [`01_rag/`](01_rag/README.md) | Retrieval-Augmented Generation: foundations + production (hybrid search, reranking, LangSmith, pgvector, FastAPI, agentic RAG) | ✅ Completed |
-| 2 | [`02_langchain/`](02_langchain/README.md) | LangChain in depth | ⏳ Planned |
-| 3 | [`03_langgraph/`](03_langgraph/README.md) | LangGraph: stateful, looping agent workflows | ⏳ Planned |
+| 2 | [`02_langchain/`](02_langchain/README.md) | LangChain in depth: LCEL, streaming and batching, structured outputs, tool calling, `create_agent`, memory and middleware | 🚧 In progress (modules 1–4 done) |
+| 3 | [`03_langgraph/`](03_langgraph/README.md) | LangGraph: state and reducers, routing, parallel branches, ReAct agent from scratch | 🚧 In progress (modules 1–2 done) |
 | 4 | [`04_mcp/`](04_mcp/README.md) | Model Context Protocol servers and clients | ⏳ Planned |
 | 5 | [`05_multi_agent/`](05_multi_agent/README.md) | Multi-agent systems | ⏳ Planned |
 | 6 | [`06_enterprise_capstone/`](06_enterprise_capstone/README.md) | Enterprise capstone project combining everything | ⏳ Planned |
