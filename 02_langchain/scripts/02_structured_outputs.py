@@ -56,7 +56,7 @@ class SupportTicketTriage(BaseModel):
 
 def main():
     llm = init_chat_model(
-        model="llama-3.3-70b-versatile",
+        model="openai/gpt-oss-20b",
         model_provider="groq",
         temperature=0,
     )

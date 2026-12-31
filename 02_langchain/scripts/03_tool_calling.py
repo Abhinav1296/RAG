@@ -92,7 +92,7 @@ def run_manual_tool_loop(llm_with_tools, tools_by_name: dict, user_question: str
 # ==================================================================
 def main():
     llm = init_chat_model(
-        model="llama-3.3-70b-versatile",
+        model="openai/gpt-oss-20b",
         model_provider="groq",
         temperature=0,
     )

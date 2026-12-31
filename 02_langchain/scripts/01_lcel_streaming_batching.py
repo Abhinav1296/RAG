@@ -22,7 +22,7 @@ def main():
     # ==================================================================
     # Swap model_provider to "openai" or "google_genai" later without rewriting imports!
     llm = init_chat_model(
-        model="llama-3.3-70b-versatile",
+        model="openai/gpt-oss-20b",
         model_provider="groq",
         temperature=0,
     )
